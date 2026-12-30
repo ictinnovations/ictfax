@@ -3,6 +3,8 @@ Introduction
 
 [![Documentation Status](https://app.readthedocs.org/projects/ictfax/badge/?version=latest)](https://ictfax.readthedocs.io/en/latest/)
 
+**Developed by [ICT Innovations](https://ictinnovations.com/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=ictfax)** · [All our open source projects](https://ictinnovations.com/projects/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=ictfax)
+
 **Documentation: [ictfax.readthedocs.io](https://ictfax.readthedocs.io/en/latest/)**
 
 ICTFAX is an open source multi-user [Fax server software] solution. ICTFAX features both inbound as well as outbound faxing solutions using T.38 protocol as well as G.711 passt hrough. ICTFAX is developed over reknown open source __Freeswitch__, __[ICTCore]__ communications frameowrk and Php based Angular framework. It support both inbound and outbound faxing. 
