@@ -21,7 +21,7 @@ FROM rockylinux:8
 # so the build cache invalidates when ICTCore moves. A branch ref caches on the
 # clone command string, which never changes, and silently keeps serving an old
 # checkout. Override with --build-arg to build against a different revision.
-ARG ICTCORE_REF=cb4f47d74a7a0d7e28a6e0168b2d46b611caad9c
+ARG ICTCORE_REF=ae89b550e0928e81d108453e3276c0bfacb59f5b
 # Remi rather than the AppStream php module. AppStream would satisfy the version
 # floor on its own, since Rocky 8 carries a php:8.2 stream, but it has never
 # packaged php-imap or php-pecl-imagick at any stream, and the email and
